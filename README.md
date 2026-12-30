@@ -5,7 +5,7 @@
 <h1 align="center">VibeBean</h1>
 
 <p align="center">
-  <strong>Local-first iOS companion &amp; agent bridge for the soundcore Work (D3200) clip-on recorder.</strong><br/>
+  <strong>Local-first Android companion &amp; agent bridge for the soundcore Work (D3200) clip-on recorder.</strong><br/>
   Turn hardware voice presses into offline transcripts, safe AI agent lookups, Feishu confirmation cards, and one-tap mobile task actions.
 </p>
 
